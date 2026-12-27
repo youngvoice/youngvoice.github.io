@@ -8,8 +8,10 @@ tags: [math]
 Chapter 3
 
 $$
-\lfloor x \rfloor = \text{the greatest integer less than or equal to x}\\
-\lceil x \rceil = \text{the least integer greater than or equal to x}
+\begin{aligned}
+\lfloor x \rfloor &= \text{the greatest integer less than or equal to x}\\
+\lceil x \rceil &= \text{the least integer greater than or equal to x}
+\end{aligned}
 $$
 
 the functions are reflections of each other about both axes:

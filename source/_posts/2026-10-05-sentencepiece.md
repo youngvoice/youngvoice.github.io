@@ -1,7 +1,6 @@
 ---
 title: SentencePiece
-description: A simple and language independent subword tokenizer
-and detokenizer for Neural Text Processing
+description: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing
 categories: [LLM, paper, tokenization]
 tags: [LLM, paper, tokenization]
 ---

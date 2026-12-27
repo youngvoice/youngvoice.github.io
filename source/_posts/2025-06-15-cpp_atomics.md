@@ -1,6 +1,6 @@
 ---
 title: C++ atomic
-description: ? 
+description: "?"
 categories: [cs, program, language, c/c++, atomic]
 tags: [cs, program, language, c/c++, atomic]
 

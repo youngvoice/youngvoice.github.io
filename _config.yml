@@ -114,4 +114,4 @@ markdown:
     linkify: true
     typographer: true
   plugins:
-    - markdown-it-katex
+    - '@renbaoshuo/markdown-it-katex'
